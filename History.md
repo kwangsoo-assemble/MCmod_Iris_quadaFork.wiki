@@ -1,0 +1,20 @@
+# History
+
+The downloads and the full notes of each version are on the [Releases](https://github.com/kwangsoo-assemble/MCmod_Iris_quadaFork/releases) page.
+Versions are upstream `1.12.4` plus the fork build number.
+
+## 1.12.4.8+mc26.4.1 (2026-12-20)
+
+- Took in upstream `edc13d3` ("Add 26.4.1 support (remove bad injection)").
+- It fixes the game failing to start on 26.4.1, because the `MixinVulkanBackend` injection failed.
+  With it, the fork runs on 26.4.1 as well.
+
+## 1.12.4.7+mc26.4 (2026-12-17)
+
+- Adds the between-pass hook `RadOit.addWorldPassHook`.
+  See [Stencil and hooks](Stencil-And-Hooks).
+
+## 1.12.4.6
+
+- Adds the stencil follow-through.
+  See [Stencil and hooks](Stencil-And-Hooks).

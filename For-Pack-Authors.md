@@ -1,0 +1,23 @@
+# For pack authors
+
+Packs that do not use the values below run exactly as on upstream.
+
+## What a pack uses
+
+- Uniform `uniform int radOitPass;`: the current pass number.
+  See [Translucent passes](Translucent-Passes).
+  0 means a single pass.
+- Routing function names, in the pack's `radOitWrite.glsl`:
+  - `RadOitSplit` and `RadOitHand`: OIT for alpha blend only.
+  - `RadOitSplitVfx`: alpha, premultiplied and additive.
+  - `RadOitSplitWater` and `RadOitCloud`: regardless of blend.
+  - `radOitPass > 1) discard`: pass 1 only.
+- The keys `rad.oitSkip` and `rad.oitTiming` in `shaders.properties`.
+
+## Who uses this fork
+
+- Pack: the team shader pack `BSL_quadaFork` (private, built on BSL 10.1.9).
+- Mod using the stencil follow-through and the between-pass hook: the team mod ShaderFX `0.27.1+26.4` (private).
+  It draws stencil portals with shaders on.
+  It finds these features by reflection.
+  Without them it draws the no-stencil look.
