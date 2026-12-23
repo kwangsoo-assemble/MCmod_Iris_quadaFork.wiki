@@ -12,7 +12,8 @@ Packs that do not use the values below run exactly as on upstream.
   - `RadOitSplitVfx`: alpha, premultiplied and additive.
   - `RadOitSplitWater` and `RadOitCloud`: regardless of blend.
   - `radOitPass > 1) discard`: pass 1 only.
-  - `radOitPass == 4`: the program supports pass 4 (see-through text).
+  - `radOitPass == 5`: the program supports pass 5 (see-through text).
+- Macro `RAD_OIT_OVER_LAYER`: after the translucents are combined, put pack buffer 13 on top (premultiplied).
 - The keys `rad.oitSkip` and `rad.oitTiming` in `shaders.properties`.
 
 ## Who uses this fork

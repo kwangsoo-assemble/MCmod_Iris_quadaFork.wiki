@@ -3,6 +3,14 @@
 The downloads and the full notes of each version are on the [Releases](https://github.com/kwangsoo-assemble/MCmod_Iris_quadaFork/releases) page.
 Versions are upstream `1.12.4` plus the fork build number.
 
+## 1.12.4.10+mc26.4.1 (2026-12-23)
+
+- Fixed see-through text backgrounds that looked too light in front of banner patterns.
+  Stacked translucent layers at the same depth caused it.
+- See-through text now uses pass 5 and pack buffer 13 instead of pass 4.
+  The pack must support pass 5.
+  See [Translucent passes](Translucent-Passes).
+
 ## 1.12.4.9+mc26.4.1 (2026-12-23)
 
 - See-through text now stays on top of translucents.
