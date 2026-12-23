@@ -12,7 +12,11 @@ The batch holds terrain, entities, particles, hand, clouds and water.
 | 7 | Transmittance (pack buffers 13 and 14). No depth write. |
 | 2 | Color accumulation. No depth write. |
 | 3 | The single front layer of water and glass. |
+| 4 | See-through text, after all the other passes. Drawn over the accumulated color. |
 
+- Pass 4 is used only by pack programs whose source contains `radOitPass == 4`.
+  Other programs get 0 and draw see-through text as before.
+- In pass 4 the blend of pack buffer 11 is ONE, ONE_MINUS_SRC_ALPHA.
 - If the pack does not use `radOitPass`, there is one pass (upstream behavior).
 - After pass 1, `depthtex1` is copied again, so later passes see the opaque fragments as depth.
 - Between passes, the written buffer of each pair becomes the read side.
