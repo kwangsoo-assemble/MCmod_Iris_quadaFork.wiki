@@ -3,6 +3,12 @@
 The downloads and the full notes of each version are on the [Releases](https://github.com/kwangsoo-assemble/MCmod_Iris_quadaFork/releases) page.
 Versions are upstream `1.12.4` plus the fork build number.
 
+## 1.12.4.11+mc26.4.1 (2026-12-25)
+
+- Took in upstream `82c5f0a` ("Fixed sky rendering condition with ImprovedFog").
+  It changes when the sky is hidden while shaders are off.
+  Nothing changes while a shader pack is on.
+
 ## 1.12.4.10+mc26.4.1 (2026-12-23)
 
 - Fixed see-through text backgrounds that looked too light in front of banner patterns.
