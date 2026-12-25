@@ -3,6 +3,14 @@
 The downloads and the full notes of each version are on the [Releases](https://github.com/kwangsoo-assemble/MCmod_Iris_quadaFork/releases) page.
 Versions are upstream `1.12.4` plus the fork build number.
 
+## 1.12.4.12+mc26.4.1 (2026-12-25)
+
+- Added pass 8, which draws stacked mod particles such as smoke once instead of four times.
+  On the maintainer's PC (RTX 5060 Ti, 1920x1080), 32 stacked soft smoke effects went from 36.0 ms to 4.8 ms of GPU time per frame.
+- The pack must support pass 8.
+  Other packs run as before.
+  See [Translucent passes](Translucent-Passes).
+
 ## 1.12.4.11+mc26.4.1 (2026-12-25)
 
 - Took in upstream `82c5f0a` ("Fixed sky rendering condition with ImprovedFog").

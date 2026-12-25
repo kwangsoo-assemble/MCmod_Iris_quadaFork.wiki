@@ -13,6 +13,8 @@ Packs that do not use the values below run exactly as on upstream.
   - `RadOitSplitWater` and `RadOitCloud`: regardless of blend.
   - `radOitPass > 1) discard`: pass 1 only.
   - `radOitPass == 5`: the program supports pass 5 (see-through text).
+  - `radOitPass == 8`: the program supports pass 8 (mod particles drawn once).
+- Macro `RAD_OIT_ONE_PASS`: pack buffers 24 and 25 hold the particles of pass 8.
 - Macro `RAD_OIT_OVER_LAYER`: after the translucents are combined, put pack buffer 13 on top (premultiplied).
 - The keys `rad.oitSkip` and `rad.oitTiming` in `shaders.properties`.
 
