@@ -3,6 +3,12 @@
 The downloads and the full notes of each version are on the [Releases](https://github.com/kwangsoo-assemble/MCmod_Iris_quadaFork/releases) page.
 Versions are upstream `1.12.4` plus the fork build number.
 
+## 1.12.4.14+mc26.4.1 (2026-12-26)
+
+- Fixed the screen freezing for about 2 seconds the first time a smoke effect plays after starting the game.
+  The shader for pass 8 is now built while the shader pack loads.
+  On the maintainer's PC the longest gap on the first smoke went from 1.81 seconds to 0.16 seconds, which is the normal gap between captures.
+
 ## 1.12.4.13+mc26.4.1 (2026-12-25)
 
 - Fixed distant particles showing in front of near ones in mods that do not sort by distance.
