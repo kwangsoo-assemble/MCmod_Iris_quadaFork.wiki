@@ -3,6 +3,13 @@
 The downloads and the full notes of each version are on the [Releases](https://github.com/kwangsoo-assemble/MCmod_Iris_quadaFork/releases) page.
 Versions are upstream `1.12.4` plus the fork build number.
 
+## 1.12.4.13+mc26.4.1 (2026-12-25)
+
+- Fixed distant particles showing in front of near ones in mods that do not sort by distance.
+  Pass 8 now takes only mods that draw far particles first.
+  ShaderFX is on the list.
+  Another mod can call `RadOit.addSortedMod(namespace)` once it sorts its particles.
+
 ## 1.12.4.12+mc26.4.1 (2026-12-25)
 
 - Added pass 8, which draws stacked mod particles such as smoke once instead of four times.

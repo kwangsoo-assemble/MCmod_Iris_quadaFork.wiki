@@ -27,6 +27,7 @@ The batch holds terrain, entities, particles, hand, clouds and water.
   - The pipeline does not write depth.
   - It comes from the first mod that drew such particles in this frame.
     Order is only right within one mod, so a second mod stays on the other passes.
+    Only mods that draw far particles first are taken, because this pass covers in draw order.
 - Draws taken by pass 8 are left out of passes 1, 6, 7 and 2.
 - Pass 8 borrows pack buffers 11 (premultiplied color and coverage) and 13 (depth span, MAX blend).
   After the pass, they are moved to pack buffers 24 and 25, and 11 is cleared.
