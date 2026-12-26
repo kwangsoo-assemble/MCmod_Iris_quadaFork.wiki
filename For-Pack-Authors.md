@@ -17,6 +17,12 @@ Packs that do not use the values below run exactly as on upstream.
 - Macro `RAD_OIT_ONE_PASS`: pack buffers 24 and 25 hold the particles of pass 8.
 - Macro `RAD_OIT_OVER_LAYER`: after the translucents are combined, put pack buffer 13 on top (premultiplied).
 - The keys `rad.oitSkip` and `rad.oitTiming` in `shaders.properties`.
+- Uniforms `uniform int sfxRecipe;` and `uniform int sfxRecipeMore;`, each on its own line in exactly this form: the material recipe of the pipeline being drawn.
+  The fork turns them into constants, so the driver removes the branches a material does not use.
+  - A mod sets the numbers with the pipeline defines `SFX_RECIPE` and `SFX_RECIPE_MORE`.
+  - A pipeline without the defines gets 1, which means no material.
+  - Programs other than the particle programs always get 1.
+  - Do not use these names in `#if` or as a local variable.
 
 ## Who uses this fork
 

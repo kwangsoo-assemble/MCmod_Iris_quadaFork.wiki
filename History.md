@@ -3,6 +3,17 @@
 The downloads and the full notes of each version are on the [Releases](https://github.com/kwangsoo-assemble/MCmod_Iris_quadaFork/releases) page.
 Versions are upstream `1.12.4` plus the fork build number.
 
+## 1.12.4.16+mc26.4.1 (2026-12-26)
+
+- Shader packs load faster on Vulkan (Windows and Linux).
+  The fork no longer optimizes most shaders before handing them to the graphics driver, because the driver does it again anyway.
+  Particle shaders of packs without material recipes are still optimized, because particles drew 3 to 5 percent slower without it.
+  On the maintainer's PC (RTX 5060 Ti, 1920x1080) loading the team pack went from 10.2 seconds to 5.2 seconds, and drawing 32 smoke effects took the same time as before.
+- Added material recipes.
+  A mod can put the number of its material in the pipeline define `SFX_RECIPE`, and the pack's particle shader then keeps only the code that material needs.
+  See [For pack authors](For-Pack-Authors).
+- 1.12.4.15 was never released.
+
 ## 1.12.4.14+mc26.4.1 (2026-12-26)
 
 - Fixed the screen freezing for about 2 seconds the first time a smoke effect plays after starting the game.
