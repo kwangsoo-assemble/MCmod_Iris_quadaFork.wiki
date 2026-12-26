@@ -3,6 +3,17 @@
 The downloads and the full notes of each version are on the [Releases](https://github.com/kwangsoo-assemble/MCmod_Iris_quadaFork/releases) page.
 Versions are upstream `1.12.4` plus the fork build number.
 
+## 1.12.4.17+mc26.4.1 (2026-12-26)
+
+- Fixed one triangle of a text background or a modded quad turning dark when Sodium is installed.
+  Sodium renamed the vertex copy method that Iris hooks into, so the last vertex before a copied batch kept an empty normal.
+  Upstream Iris has the same problem at the time of writing.
+- Fixed translucent parts held in first person (for example Figura `FirstPerson` parts) hiding every translucent object behind them.
+  The hand is now split by fragment.
+  Opaque fragments are drawn in the solid hand pass and translucent fragments in the translucent hand pass, and the hand is drawn two times instead of three.
+  This needs a pack that supports order independent translucency.
+  Other packs run as before.
+
 ## 1.12.4.16+mc26.4.1 (2026-12-26)
 
 - Shader packs load faster on Vulkan (Windows and Linux).
